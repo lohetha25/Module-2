@@ -12,8 +12,38 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+*AI-assisted reference solution for learning and practice.*
+
+```python
+def result(a, b):
+    if b == 0:
+        raise ValueError("Divisor must not be zero.")
+    return a % b
+
+a = int(input("Dividend: "))
+b = int(input("Divisor: "))
+try:
+    print("Modulo:", result(a, b))
+except ValueError as error:
+    print(error)
+```
 
 ## Output
 
+```text
+Dividend: 29
+Divisor: 6
+Modulo: 5
+```
+
+Additional test case:
+
+```text
+Dividend: 10
+Divisor: 0
+Divisor must not be zero.
+```
+
 ## Result
+
+The function returns the remainder and rejects a zero divisor.
