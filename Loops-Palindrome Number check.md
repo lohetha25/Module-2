@@ -17,8 +17,6 @@ To write a Python program that checks whether a given number is a **palindrome**
 
 ## 🧾 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 num = int(input("Enter a number: "))
 temp = num

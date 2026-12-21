@@ -12,8 +12,6 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 def result(a, b):
     if b == 0:

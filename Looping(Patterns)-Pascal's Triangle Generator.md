@@ -28,8 +28,6 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 
 ## 🧪 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 from math import comb
 

@@ -10,8 +10,6 @@ To write a Python program that defines a **lambda function** which takes two arg
 
 ## 🧾 Program
 
-*AI-assisted reference solution for learning and practice.*
-
 ```python
 a = int(input("First number: "))
 b = int(input("Second number: "))
